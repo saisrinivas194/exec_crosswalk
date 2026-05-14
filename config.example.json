@@ -1,0 +1,15 @@
+{
+  "exec_files_dir": "exec_master_files/Exec Master List",
+  "review_output_dir": "review_output",
+  "review_required": true,
+  "firebase": {
+    "credentials_path": "path/to/serviceAccountKey.json",
+    "database_url": "https://your-project-id.firebaseio.com",
+    "companies_collection": "companies",
+    "executives_collection": "executives",
+    "company_name_field": "name",
+    "company_id_field": null
+  },
+  "fuzzy_match_threshold": 0.75,
+  "dry_run": false
+}
